@@ -15,16 +15,14 @@
 }
 
 #cursor {
-  height: 2rem;
-  width: 2rem;
+  height: 0.5rem;
+  width: 0.5rem;
   border-radius: 50%;
-  background-color: #ffffff0b;
+  background-color: #fffef0;
   backdrop-filter: blur(3px);
-  border: 2px solid rgb(215, 227, 255);
-  box-shadow: 0 0 2rem rgb(254, 255, 255);
+  border: 2px solid #fffef0;
+  box-shadow: 0 0 1.2rem rgb(254, 255, 255);
   position: fixed;
-  font-size: 1rem;
-  display: flex;
   user-select: none;
   pointer-events: none;
   z-index: 10000;

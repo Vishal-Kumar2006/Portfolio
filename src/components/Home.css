@@ -41,7 +41,7 @@
 .home-description {
   width: 90%;
   margin-left: 0;
-  font-size: 1.2rem;
+  font-size: 1rem;
   font-weight: 50;
   color: rgba(255, 255, 255, 0.863);
   text-align: start;
@@ -89,7 +89,7 @@
 
 .profile-description {
   color: rgb(208, 208, 208);
-  font-size: 1.5rem;
+  font-size: 1rem;
   font-weight: 100;
   text-align: center;
 }
@@ -104,13 +104,13 @@
 }
 
 .projects-tech-stacks h1 {
-  font-size: 3rem;
+  font-size: 2rem;
   color: rgb(220, 220, 220);
 }
 
 .projects-tech-stacks p {
   color: rgb(132, 132, 132);
-  font-size: 1.5rem;
+  font-size: rem;
 }
 
 .languages {
@@ -132,7 +132,7 @@
   background-color: rgba(0, 0, 0, 0.3);
   backdrop-filter: blur(2px);
 
-  font-size: 2rem;
+  font-size: 3rem;
   padding: 1rem 2rem 0rem 2rem;
   border-radius: 0.5rem;
   transition: 0.3s linear;

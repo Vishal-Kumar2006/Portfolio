@@ -44,8 +44,8 @@ function App() {
     const handleMouseMove = (e) => {
       // Show and move cursor
       gsap.to("#cursor", {
-        x: e.clientX - 16,
-        y: e.clientY - 15,
+        x: e.clientX - 7,
+        y: e.clientY - 7,
         opacity: 1,
         duration: 0.9,
         ease: "elastic",
