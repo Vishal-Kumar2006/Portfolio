@@ -1,25 +1,15 @@
 .navbar {
-<<<<<<< HEAD
-  background-color: #3535351f;
-=======
   background-color: #3535350e;
->>>>>>> f69ee1e (Updating Styling)
   backdrop-filter: blur(9px);
   position: fixed;
   top: 0;
   left: 0;
-<<<<<<< HEAD
-  width: 98%;
-  z-index: 1000;
-  padding-left: 2%;
-=======
   z-index: 1000;
   padding-left: 2%;
   width: 95.5%;
   margin: 1rem;
   border-radius: 2rem;
   box-shadow: 0 0 0.8rem rgba(0, 0, 0, 0.4);
->>>>>>> f69ee1e (Updating Styling)
 }
 
 .logo {
@@ -66,15 +56,10 @@
   padding: 1rem 2rem 1rem 2rem;
   transition: 0.1s;
   border-radius: 5rem;
-<<<<<<< HEAD
-  backdrop-filter: blur(1px);
-  background-color: #33333326;
-=======
 
   background-color: #ffffff22;
   backdrop-filter: blur(4px);
   box-shadow: 0 0 0.6rem rgba(0, 0, 0, 0.2);
->>>>>>> f69ee1e (Updating Styling)
   border: 1px solid transparent;
   cursor: pointer;
 }
@@ -99,10 +84,6 @@
 /* Mobile View */
 @media screen and (max-width: 768px) {
   .navbar {
-<<<<<<< HEAD
-    box-shadow: 2px 2px 1.5rem rgb(166, 166, 166);
-    height: 4rem;
-=======
     padding: 0;
     padding-left: 2%;
     width: 93%;
@@ -111,7 +92,6 @@
   .container {
     padding: 0;
     margin: 0;
->>>>>>> f69ee1e (Updating Styling)
   }
 
   .logo {
@@ -155,18 +135,11 @@
   }
 }
 
-<<<<<<< HEAD
-@media screen and (max-width: 768px) {
-  .navbar {
-    box-shadow: 2px 2px 1.5rem rgb(166, 166, 166);
-    height: 3rem;
-=======
 @media screen and (max-width: 480px) {
   .navbar {
     padding: 0;
     padding-left: 2%;
     width: 90%;
     height: 3.5rem;
->>>>>>> f69ee1e (Updating Styling)
   }
 }

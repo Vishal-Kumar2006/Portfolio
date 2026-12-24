@@ -6,13 +6,6 @@
   color: #fff;
   height: 100%;
   cursor: pointer;
-<<<<<<< HEAD
-}
-
-.contact {
-  width: 70%;
-  margin: 10rem 15%;
-=======
   backdrop-filter: blur(4px);
   background: none;
   width: 45%;
@@ -21,7 +14,6 @@
 .contact {
   padding-top: 10rem;
   background: linear-gradient(180deg, rgb(195, 195, 0), rgb(0, 255, 21) 90%);
->>>>>>> f69ee1e (Updating Styling)
 }
 
 .heading {
@@ -123,14 +115,6 @@
 }
 
 @media screen and (max-width: 768px) {
-<<<<<<< HEAD
-  .contact {
-    width: 70%;
-    margin: 10rem 15%;
-  }
-
-=======
->>>>>>> f69ee1e (Updating Styling)
   .heading {
     font-size: 2.5rem;
   }
@@ -166,14 +150,6 @@
 }
 
 @media screen and (max-width: 480px) {
-<<<<<<< HEAD
-  .contact {
-    width: 65%;
-    margin: 10rem 15%;
-  }
-
-=======
->>>>>>> f69ee1e (Updating Styling)
   .heading {
     font-size: 1.8rem;
   }
@@ -205,14 +181,6 @@
 }
 
 @media screen and (max-width: 380px) {
-<<<<<<< HEAD
-  .contact {
-    width: 85%;
-    margin: 10rem 7.5%;
-  }
-
-=======
->>>>>>> f69ee1e (Updating Styling)
   .connect-link {
     font-size: 2.5rem;
     text-decoration: none;

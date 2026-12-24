@@ -98,11 +98,7 @@ const Projects = () => {
         <div className="headings">
           <h2 className="heading">My Projects</h2>
           <p className="sub-heading">Here are some of my best works.</p>
-<<<<<<< HEAD
-          <p>Please Scrool Up</p>
-=======
           <p>Scroll to explore my projects.</p>
->>>>>>> f69ee1e (Updating Styling)
         </div>
       </Reveal>
       <ProjectPage projects={projects} />

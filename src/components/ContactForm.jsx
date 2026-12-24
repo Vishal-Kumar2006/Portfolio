@@ -45,68 +45,6 @@ export default function ContactForm() {
 
   return (
     <section className="ContactForm" id="contact-form">
-<<<<<<< HEAD
-      <form onSubmit={onSubmit}>
-        <Reveal>
-          <h2 className="connection-form-heading">Connect With Me</h2>
-        </Reveal>
-        <Reveal>
-          <div className="input">
-            <label htmlFor="name" id="name">
-              Name
-            </label>
-            <input
-              type="text"
-              name="name"
-              id="name"
-              required
-              value={formData.name}
-              onChange={(e) =>
-                setFormData({ ...formData, [e.target.name]: e.target.value })
-              }
-            />
-          </div>
-        </Reveal>
-
-        <Reveal>
-          <div className="input">
-            <label htmlFor="name" id="emails">
-              Email
-            </label>
-            <input
-              type="email"
-              name="emails"
-              id="emails"
-              required
-              value={formData.emails}
-              onChange={(e) =>
-                setFormData({ ...formData, [e.target.name]: e.target.value })
-              }
-            />
-          </div>
-        </Reveal>
-        <Reveal>
-          <div className="input">
-            <label htmlFor="message" id="message">
-              Enter Your Message
-            </label>
-
-            <textarea
-              name="message"
-              id="message"
-              required
-              value={formData.message}
-              onChange={(e) =>
-                setFormData({ ...formData, [e.target.name]: e.target.value })
-              }></textarea>
-          </div>
-        </Reveal>
-        <button type="submit">Send Message</button>
-        <Reveal>
-          <p className="result">{result}</p>
-        </Reveal>
-      </form>
-=======
       <Reveal>
         <form onSubmit={onSubmit} className="ContactForm-form">
           <h2 className="connection-form-heading">Connect With Me</h2>
@@ -165,7 +103,6 @@ export default function ContactForm() {
           </Reveal>
         </form>
       </Reveal>
->>>>>>> f69ee1e (Updating Styling)
     </section>
   );
 }
