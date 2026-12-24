@@ -39,6 +39,17 @@ const Contact = () => {
         effect={"cards"}
         grabCursor={true}
         modules={[EffectCards]}
+<<<<<<< HEAD
+=======
+        // loop={true}
+        // speed={600}
+        cardsEffect={{
+          slideShadows: true,
+          rotate: true,
+          perSlideOffset: 8,
+          perSlideRotate: 2,
+        }}
+>>>>>>> f69ee1e (Updating Styling)
         className="mySwiper">
         <SwiperSlide>
           <Reveal>

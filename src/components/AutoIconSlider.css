@@ -1,0 +1,140 @@
+.auto-icon-slider {
+  width: 100%;
+  min-width: 0;
+  text-align: center;
+}
+
+.slider-title {
+  color: white;
+  font-size: 1.6rem;
+  margin: 0 0 1.5rem;
+}
+
+.skill-swiper {
+  width: 100%;
+  padding: 0;
+}
+
+.skill-swiper .swiper-slide {
+  height: auto;
+  display: flex;
+  justify-content: center;
+  border-radius: 0.8rem;
+}
+
+.skill-slide {
+  width: 100%;
+  min-height: 125px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.8rem;
+
+  padding: 1rem 0.5rem;
+
+  color: white;
+
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: 0.8rem;
+
+  transition: 0.3s ease;
+}
+
+.skill-slide:hover {
+  background: rgba(255, 255, 255, 0.16);
+  transform: scale(1.03);
+}
+
+.skill-icon {
+  font-size: 3.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.skill-name {
+  color: white;
+  font-size: 1rem;
+  font-weight: 500;
+  margin: 0;
+  text-align: center;
+}
+
+@media screen and (max-width: 480px) {
+  .auto-icon-slider {
+    width: 100%;
+    padding: 0;
+    margin: 0;
+  }
+
+  .slider-title {
+    color: white;
+    font-size: 1.6rem;
+    margin: 0 0 1.5rem;
+  }
+
+  .skill-swiper {
+    padding: 0;
+    margin: 0;
+  }
+
+  .skill-swiper .swiper-slide {
+    height: auto;
+    display: flex;
+    justify-content: center;
+    border-radius: 0.8rem;
+  }
+
+  .skill-slide {
+    min-height: 125px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 0.8rem;
+
+    padding: 1rem 0.5rem;
+
+    color: white;
+
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    border-radius: 0.8rem;
+
+    transition: 0.3s ease;
+  }
+
+  .skill-slide:hover {
+    background: rgba(255, 255, 255, 0.16);
+    transform: scale(1.03);
+  }
+
+  .skill-icon {
+    font-size: 3.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .skill-name {
+    color: white;
+    font-size: 1rem;
+    font-weight: 500;
+    margin: 0;
+    text-align: center;
+  }
+
+  .slider-title {
+    font-size: 1.4rem;
+  }
+
+  .skill-icon {
+    font-size: 8rem;
+  }
+
+  .skill-name {
+    font-size: 0.9rem;
+  }
+}

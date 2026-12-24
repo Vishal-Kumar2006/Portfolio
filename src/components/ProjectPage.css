@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 .swiper {
   width: 100%;
   height: 100%;
@@ -44,5 +45,336 @@
     width: 260px;
     padding: 0;
     margin: 0;
+=======
+/* =====================================
+   PROJECT PAGE & SWIPER
+===================================== */
+
+.ProjectPage {
+  width: 100%;
+  min-width: 0;
+}
+
+.ProjectPage .project-swiper {
+  width: 100%;
+  padding: 3rem 0 4rem;
+  box-sizing: border-box;
+}
+
+.ProjectPage .project-swiper .swiper-slide {
+  width: 450px;
+  max-width: calc(100vw - 32px);
+  height: auto;
+  display: flex;
+  align-items: stretch;
+  background-position: center;
+  background-size: cover;
+  backdrop-filter: blur(4px);
+}
+
+/* =====================================
+   PROJECT CARD
+===================================== */
+
+.ProjectPage .Project {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  width: 100%;
+  height: 100%;
+  padding: 0.8rem;
+  box-sizing: border-box;
+
+  background-color: #ffffff1b;
+  border-radius: 0 0 1.8rem 1.8rem;
+  box-shadow: 0 0 0.4rem rgba(0, 0, 0, 0.741);
+}
+
+.ProjectPage .Project > * {
+  width: 100%;
+}
+
+/* =====================================
+   PROJECT DETAILS
+===================================== */
+
+.ProjectPage .detail {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 1rem;
+  width: 100%;
+  min-width: 0;
+}
+
+/* Image */
+
+.ProjectPage .left-Part {
+  flex: 1.1;
+  min-width: 0;
+}
+
+.ProjectPage .video {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  overflow: hidden;
+  backdrop-filter: blur(2px);
+}
+
+.ProjectPage .project-video {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  border-radius: 0.5rem;
+}
+
+/* Project content */
+
+.ProjectPage .right-Part {
+  flex: 0.9;
+  min-width: 0;
+  margin-top: 0.5rem;
+}
+
+.ProjectPage .right-Part > * {
+  width: 100%;
+}
+
+.ProjectPage .right-Part h2 {
+  font-size: 1.5rem;
+  color: rgb(0, 0, 0);
+  margin: 0.2rem 0;
+  overflow-wrap: anywhere;
+}
+
+.ProjectPage .description {
+  color: rgb(50, 50, 50);
+  margin: 0.5rem 0;
+  font-size: 1rem;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+
+.ProjectPage .tech-stacks {
+  color: rgb(45, 45, 45);
+  font-size: 1rem;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+
+/* =====================================
+   PROJECT LINKS
+===================================== */
+
+.ProjectPage .project-links {
+  display: flex;
+  gap: 1rem;
+  width: 100%;
+  margin-top: 1rem;
+}
+
+.ProjectPage .project-links div {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  min-width: 0;
+}
+
+.ProjectPage .demo-link,
+.ProjectPage .github-link {
+  flex: 1;
+}
+
+.ProjectPage .project-link-anchor-tag {
+  display: block;
+  width: 100%;
+  box-sizing: border-box;
+
+  color: rgba(0, 0, 0, 0.903);
+  background-color: #ffffff22;
+  backdrop-filter: blur(4px);
+  box-shadow: 0 0 0.6rem rgba(0, 0, 0, 0.2);
+
+  padding: 1.2rem;
+  border-radius: 1.8rem;
+
+  text-decoration: none;
+  text-align: center;
+  font-size: 1.2rem;
+
+  transition: all 0.2s ease-in-out;
+}
+
+.ProjectPage .project-link-anchor-tag:hover {
+  color: #0800ffdc;
+  backdrop-filter: blur(10px);
+  background-color: #ffffff0e;
+}
+
+/* =====================================
+   TABLET - 761px to 1024px
+===================================== */
+
+@media screen and (max-width: 1024px) {
+  .ProjectPage .project-swiper {
+    padding: 2.5rem 0 3.5rem;
+  }
+
+  .ProjectPage .project-swiper .swiper-slide {
+    width: 420px;
+  }
+
+  .ProjectPage .Project {
+    padding: 0.7rem;
+  }
+
+  .ProjectPage .detail {
+    gap: 0.7rem;
+  }
+
+  .ProjectPage .right-Part h2 {
+    font-size: 1.3rem;
+  }
+
+  .ProjectPage .description,
+  .ProjectPage .tech-stacks {
+    font-size: 0.9rem;
+  }
+
+  .ProjectPage .project-link-anchor-tag {
+    padding: 1rem;
+    font-size: 1rem;
+  }
+}
+
+/* =====================================
+   MOBILE - 481px to 760px
+===================================== */
+
+@media screen and (max-width: 760px) {
+  .ProjectPage .project-swiper {
+    padding: 2rem 0 3rem;
+  }
+
+  .ProjectPage .project-swiper .swiper-slide {
+    width: 380px;
+  }
+
+  .ProjectPage .Project {
+    height: auto;
+    padding: 0.7rem;
+  }
+
+  .ProjectPage .detail {
+    flex-direction: column;
+    gap: 0.8rem;
+  }
+
+  .ProjectPage .left-Part,
+  .ProjectPage .right-Part {
+    flex: none;
+    width: 100%;
+  }
+
+  .ProjectPage .right-Part {
+    margin-top: 0;
+  }
+
+  .ProjectPage .right-Part h2 {
+    font-size: 1.2rem;
+  }
+
+  .ProjectPage .description {
+    font-size: 0.9rem;
+    margin: 0.4rem 0;
+  }
+
+  .ProjectPage .tech-stacks {
+    font-size: 0.85rem;
+  }
+
+  .ProjectPage .project-links {
+    gap: 0.7rem;
+    margin-top: 0.9rem;
+  }
+
+  .ProjectPage .project-link-anchor-tag {
+    padding: 0.8rem 0.5rem;
+    font-size: 0.9rem;
+    border-radius: 1rem;
+  }
+}
+
+/* =====================================
+   SMALL MOBILE - 381px to 480px
+===================================== */
+
+@media screen and (max-width: 480px) {
+  .ProjectPage .project-swiper {
+    padding: 1.5rem 0 2.5rem;
+  }
+
+  .ProjectPage .project-swiper .swiper-slide {
+    width: 320px;
+  }
+
+  .ProjectPage .Project {
+    padding: 0.6rem;
+    border-radius: 0 0 1rem 1rem;
+  }
+
+  .ProjectPage .right-Part h2 {
+    font-size: 1.1rem;
+  }
+
+  .ProjectPage .description {
+    font-size: 0.82rem;
+    line-height: 1.4;
+  }
+
+  .ProjectPage .tech-stacks {
+    font-size: 0.8rem;
+  }
+
+  .ProjectPage .project-link-anchor-tag {
+    padding: 0.7rem 0.4rem;
+    font-size: 0.82rem;
+  }
+}
+
+/* =====================================
+   VERY SMALL MOBILE - 380px and below
+===================================== */
+
+@media screen and (max-width: 380px) {
+  .ProjectPage .project-swiper .swiper-slide {
+    width: 270px;
+  }
+
+  .ProjectPage .Project {
+    padding: 0.5rem;
+  }
+
+  .ProjectPage .right-Part h2 {
+    font-size: 1rem;
+  }
+
+  .ProjectPage .description {
+    font-size: 0.76rem;
+  }
+
+  .ProjectPage .tech-stacks {
+    font-size: 0.73rem;
+  }
+
+  .ProjectPage .project-link-anchor-tag {
+    padding: 0.6rem 0.3rem;
+    font-size: 0.73rem;
+>>>>>>> f69ee1e (Updating Styling)
   }
 }

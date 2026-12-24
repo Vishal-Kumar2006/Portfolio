@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 .About {
   margin: 10rem 5rem;
 }
@@ -83,5 +84,493 @@
 
   .lists li {
     font-size: 0.8rem;
+=======
+/* =========================================
+   ABOUT SECTION - MAIN CONTAINER
+========================================= */
+
+.About {
+  width: 100%;
+  padding: 8rem 5rem;
+  margin-bottom: 0;
+  box-sizing: border-box;
+
+  background: linear-gradient(180deg, purple 10%, rgb(60, 171, 0), blue);
+}
+
+/* =========================================
+   1. PROFILE SUMMARY
+========================================= */
+
+.About .summary {
+  width: 100%;
+  max-width: 1050px;
+  margin: 0 auto 5rem;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.2rem;
+
+  text-align: center;
+  color: rgba(255, 255, 255, 0.85);
+}
+
+/* Reveal wrapper */
+
+.About .summary > * {
+  width: 100%;
+}
+
+/* Individual paragraphs */
+
+.About .summary p {
+  margin: 0;
+  padding: 1.3rem 1.8rem;
+
+  font-size: 1.08rem;
+  line-height: 1.9;
+  letter-spacing: 0.2px;
+
+  color: rgba(255, 255, 255, 0.85);
+
+  background: rgba(0, 0, 0, 0.13);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 1rem;
+
+  backdrop-filter: blur(8px);
+  box-shadow: 0 5px 18px rgba(0, 0, 0, 0.12);
+
+  transition: all 0.3s ease;
+}
+
+.About .summary p:hover {
+  background: rgba(0, 0, 0, 0.22);
+  border-color: rgba(255, 255, 255, 0.3);
+  transform: translateY(-3px);
+}
+
+.About .summary .profile-description {
+  font-size: 1.2rem;
+  color: white;
+  font-weight: 500;
+
+  background: rgba(0, 0, 0, 0.23);
+  border-left: 4px solid rgba(255, 255, 255, 0.8);
+}
+
+/* =========================================
+   COMMON ABOUT SECTION STYLING
+========================================= */
+
+.About .about-sections {
+  width: 100%;
+  max-width: 1100px;
+  margin: 4rem auto;
+  color: rgba(255, 255, 255, 0.85);
+}
+
+.About .about-sections h3 {
+  margin: 0 0 0.8rem;
+
+  font-size: 2rem;
+  font-weight: 700;
+  color: white;
+  letter-spacing: 0.5px;
+}
+
+.About .about-sections hr {
+  width: 75px;
+  height: 4px;
+  margin: 0 0 2rem;
+
+  border: none;
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.85);
+}
+
+/* =========================================
+   2. TECHNICAL SKILLS
+========================================= */
+
+.About .skills-strength {
+  padding: 2rem;
+  box-sizing: border-box;
+
+  background: rgba(0, 0, 0, 0.16);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: 1.2rem;
+
+  backdrop-filter: blur(8px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.16);
+}
+
+/* Two-column skill list */
+
+.About .skills-strength .lists {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+
+.About .skills-strength .lists li {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+
+  min-width: 0;
+  padding: 1rem 1.1rem;
+
+  font-size: 1rem;
+  line-height: 1.6;
+  color: rgba(255, 255, 255, 0.85);
+
+  background: rgba(255, 255, 255, 0.09);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 0.7rem;
+
+  transition: all 0.3s ease;
+}
+
+.About .skills-strength .lists li:hover {
+  background: rgba(255, 255, 255, 0.17);
+  transform: translateX(5px);
+}
+
+.About .skills-strength .lists li b {
+  color: white;
+  white-space: nowrap;
+}
+
+/* =========================================
+   3. KEY HIGHLIGHTS
+========================================= */
+
+.About .highlights {
+  padding: 1rem 0;
+}
+
+.About .highlights .lists {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+
+.About .highlights .lists li {
+  position: relative;
+  min-width: 0;
+
+  padding: 1.2rem 1.3rem;
+  font-size: 1rem;
+  line-height: 1.7;
+
+  color: rgba(255, 255, 255, 0.85);
+
+  background: rgba(0, 0, 0, 0.17);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 0.9rem;
+
+  backdrop-filter: blur(6px);
+  transition: all 0.3s ease;
+}
+
+.About .highlights .lists li:hover {
+  transform: translateY(-4px);
+  background: rgba(0, 0, 0, 0.3);
+  border-color: rgba(255, 255, 255, 0.3);
+}
+
+.About .highlights .lists li b {
+  color: white;
+}
+
+/* Last highlight spans full width */
+
+.About .highlights .lists li:last-child {
+  grid-column: 1 / -1;
+}
+
+/* =========================================
+   4. BEYOND CODE
+========================================= */
+
+.About .extra {
+  padding: 2rem;
+  box-sizing: border-box;
+
+  background: rgba(0, 0, 0, 0.17);
+  border-left: 4px solid rgba(255, 255, 255, 0.8);
+  border-radius: 0.8rem;
+
+  backdrop-filter: blur(8px);
+}
+
+.About .extra p {
+  max-width: 950px;
+  margin: 0;
+
+  font-size: 1.08rem;
+  line-height: 1.9;
+  color: rgba(255, 255, 255, 0.82);
+}
+
+/* =========================================
+   5. TECH STACK SHOWCASE
+========================================= */
+
+.About .skills-showcase {
+  width: 100%;
+  margin-top: 6rem;
+  text-align: center;
+}
+
+.About .skills-showcase-h1 {
+  font-size: 2.2rem;
+  color: rgb(251, 251, 251);
+}
+
+.About .skills-showcase-p {
+  font-size: 1.1rem;
+  color: rgba(255, 255, 255, 0.75);
+}
+
+/* Skill category grid */
+
+.About .skill-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 2rem;
+
+  width: 100%;
+  margin: 3rem auto 0;
+}
+
+.About .skill-grid > * {
+  min-width: 0;
+}
+
+.About .skill-category {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  min-width: 0;
+  min-height: 230px;
+  padding: 1.5rem;
+  box-sizing: border-box;
+
+  background: rgba(0, 0, 0, 0.15);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 1rem;
+
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.5);
+  backdrop-filter: blur(4px);
+
+  transition: all 0.3s ease;
+}
+
+.About .skill-category:hover {
+  transform: translateY(-5px);
+  background: rgba(0, 0, 0, 0.3);
+  border-color: rgba(255, 255, 255, 0.4);
+}
+
+/* =========================================
+   TABLET - 768px
+========================================= */
+
+@media screen and (max-width: 768px) {
+  .About {
+    padding: 7rem 2rem;
+  }
+
+  .About .summary {
+    margin-bottom: 4rem;
+    gap: 1rem;
+  }
+
+  .About .summary p {
+    padding: 1.1rem;
+    font-size: 1rem;
+  }
+
+  .About .summary .profile-description {
+    font-size: 1.08rem;
+  }
+
+  .About .about-sections {
+    margin: 3rem auto;
+  }
+
+  .About .about-sections h3 {
+    font-size: 1.7rem;
+  }
+
+  .About .skills-strength {
+    padding: 1.5rem;
+  }
+
+  .About .skills-strength .lists li,
+  .About .highlights .lists li {
+    font-size: 0.9rem;
+    padding: 0.9rem;
+  }
+
+  .About .skill-grid {
+    gap: 1.2rem;
+  }
+
+  .About .skill-category {
+    min-height: 210px;
+    padding: 1rem;
+  }
+
+  .About .skills-showcase-h1 {
+    font-size: 1.9rem;
+  }
+}
+
+/* =========================================
+   MOBILE - 480px
+========================================= */
+
+@media screen and (max-width: 480px) {
+  .About {
+    padding: 5rem 1rem;
+  }
+
+  .About .summary {
+    margin-bottom: 3rem;
+    gap: 0.8rem;
+  }
+
+  .About .summary p {
+    padding: 1rem;
+    font-size: 0.9rem;
+    line-height: 1.7;
+    border-radius: 0.8rem;
+  }
+
+  .About .summary .profile-description {
+    font-size: 0.98rem;
+  }
+
+  .About .about-sections {
+    margin: 2.5rem auto;
+  }
+
+  .About .about-sections h3 {
+    font-size: 1.5rem;
+  }
+
+  .About .skills-strength {
+    padding: 1rem;
+  }
+
+  /* Technical skills become one column */
+
+  .About .skills-strength .lists {
+    grid-template-columns: 1fr;
+    gap: 0.7rem;
+  }
+
+  .About .skills-strength .lists li {
+    padding: 0.85rem;
+    font-size: 0.88rem;
+  }
+
+  /* Highlights become one column */
+
+  .About .highlights .lists {
+    grid-template-columns: 1fr;
+    gap: 0.8rem;
+  }
+
+  .About .highlights .lists li {
+    grid-column: auto;
+    padding: 1rem;
+    font-size: 0.9rem;
+  }
+
+  /* Beyond Code */
+
+  .About .extra {
+    padding: 1.2rem;
+  }
+
+  .About .extra p {
+    font-size: 0.92rem;
+    line-height: 1.7;
+  }
+
+  /* Skill showcase */
+
+  .About .skills-showcase {
+    margin-top: 4rem;
+  }
+
+  .About .skills-showcase-h1 {
+    font-size: 1.55rem;
+  }
+
+  .About .skills-showcase-p {
+    font-size: 0.9rem;
+    line-height: 1.6;
+  }
+
+  .About .skill-grid {
+    grid-template-columns: 1fr;
+    gap: 1.2rem;
+    margin-top: 2rem;
+  }
+
+  .About .skill-category {
+    min-height: 190px;
+    padding: 1rem;
+  }
+}
+
+/* =========================================
+   VERY SMALL MOBILE - 360px
+========================================= */
+
+@media screen and (max-width: 360px) {
+  .About {
+    padding: 4rem 0.8rem;
+  }
+
+  .About .summary p {
+    font-size: 0.85rem;
+    padding: 0.85rem;
+  }
+
+  .About .summary .profile-description {
+    font-size: 0.9rem;
+  }
+
+  .About .about-sections h3 {
+    font-size: 1.35rem;
+  }
+
+  .About .skills-strength {
+    padding: 0.8rem;
+  }
+
+  .About .skills-strength .lists li,
+  .About .highlights .lists li {
+    font-size: 0.82rem;
+  }
+
+  .About .skills-showcase-h1 {
+    font-size: 1.35rem;
+>>>>>>> f69ee1e (Updating Styling)
   }
 }

@@ -83,7 +83,10 @@ function App() {
   return (
     <div className="App">
       <div id="cursor"></div>
+<<<<<<< HEAD
       <img className="bg-video" src={bg_Image} alt="BG-Image" />
+=======
+>>>>>>> f69ee1e (Updating Styling)
 
       <Navbar scrollToSection={scrollToSection} />
       <ToastContainer />

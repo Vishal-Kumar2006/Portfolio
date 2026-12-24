@@ -1,10 +1,17 @@
 .footer {
   width: 100%;
+<<<<<<< HEAD
   background-color: #0000004b;
   box-shadow: 0 0 10rem rgb(3, 0, 11);
   backdrop-filter: blur(5px);
   padding: 2rem 0;
   position: sticky;
+=======
+  backdrop-filter: blur(5px);
+  padding: 2rem 0;
+  position: sticky;
+  background: linear-gradient(180deg, blue, black 90%);
+>>>>>>> f69ee1e (Updating Styling)
 }
 
 .footer-container {
