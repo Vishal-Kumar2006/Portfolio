@@ -8,11 +8,16 @@
   cursor: pointer;
   backdrop-filter: blur(4px);
   background: none;
-  width: 45%;
+}
+
+.mySwiper {
+  width: 74%;
+  margin: 10%;
 }
 
 .contact {
   padding-top: 10rem;
+  border: 1px solid black;
   background: linear-gradient(180deg, rgb(195, 195, 0), rgb(0, 255, 21) 90%);
 }
 
