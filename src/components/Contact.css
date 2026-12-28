@@ -16,8 +16,8 @@
 }
 
 .contact {
-  padding-top: 10rem;
-  border: 1px solid black;
+  padding: 10rem 0;
+
   background: linear-gradient(180deg, rgb(195, 195, 0), rgb(0, 255, 21) 90%);
 }
 
